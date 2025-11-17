@@ -1,0 +1,3 @@
+insert_buffer -net A -type BUF_X2  # Crosstalk 0.120
+insert_buffer -net E -type BUF_X2  # Crosstalk 0.150
+insert_buffer -net X -type BUF_X2  # Crosstalk 0.200

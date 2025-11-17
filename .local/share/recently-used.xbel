@@ -1,0 +1,806 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xbel version="1.0"
+      xmlns:bookmark="http://www.freedesktop.org/standards/desktop-bookmarks"
+      xmlns:mime="http://www.freedesktop.org/standards/shared-mime-info"
+>
+  <bookmark href="file:///home/advitha/amd.txt" added="2025-10-07T15:33:32.761958Z" modified="2025-10-07T16:08:17.520862Z" visited="2025-10-07T15:33:32.761959Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-10-07T16:08:17.520860Z" count="13"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/md4.txt" added="2025-10-08T00:04:44.002291Z" modified="2025-10-08T00:28:42.385603Z" visited="2025-10-08T00:04:44.002292Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-10-08T00:28:42.385599Z" count="7"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/rtl/alu.v" added="2025-10-28T04:28:51.738540Z" modified="2025-10-28T04:29:02.290099Z" visited="2025-10-28T04:28:51.738541Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-verilog"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-10-28T04:29:02.290097Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/rtl/top.v" added="2025-10-28T04:30:07.309427Z" modified="2025-10-28T04:31:10.413762Z" visited="2025-10-28T04:30:07.309427Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-verilog"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-10-28T04:31:10.413760Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/rtl/scrip.pl" added="2025-10-28T04:31:50.912814Z" modified="2025-10-28T05:06:37.061785Z" visited="2025-10-28T04:31:50.912815Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-10-28T05:06:37.061782Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/scrip.pl" added="2025-10-28T05:07:40.486019Z" modified="2025-10-28T05:07:54.058584Z" visited="2025-10-28T05:07:40.486020Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-10-28T05:07:54.058582Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/scripting/timing_report.txt" added="2025-10-28T06:02:06.704054Z" modified="2025-10-28T06:11:13.011415Z" visited="2025-10-28T06:02:06.704054Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-10-28T06:11:13.011413Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/scripting/run.sh" added="2025-10-28T06:02:57.643446Z" modified="2025-10-28T06:11:50.097115Z" visited="2025-10-28T06:02:57.643447Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-shellscript"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-10-28T06:11:50.097112Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/scripting/detect.awk" added="2025-10-28T06:03:34.342655Z" modified="2025-10-28T06:13:17.837848Z" visited="2025-10-28T06:03:34.342656Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-awk"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-10-28T06:13:17.837846Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/scripting/clean.sh" added="2025-10-28T06:04:41.314566Z" modified="2025-10-28T06:05:49.869782Z" visited="2025-10-28T06:04:41.314567Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-shellscript"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-10-28T06:05:49.869779Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/scripting/buffer.pl" added="2025-10-28T06:06:23.338242Z" modified="2025-10-28T06:15:40.293596Z" visited="2025-10-28T06:06:23.338243Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-10-28T06:15:40.293594Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/scripting/clean.sed" added="2025-10-28T06:12:50.976336Z" modified="2025-10-28T06:34:58.868485Z" visited="2025-10-28T06:12:50.976337Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-10-28T06:34:58.868483Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/scripting/parse.awk" added="2025-10-28T06:19:22.186456Z" modified="2025-10-28T06:34:39.068327Z" visited="2025-10-28T06:19:22.186457Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-awk"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-10-28T06:34:39.068325Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/scripting/generate.pl" added="2025-10-28T06:19:52.315008Z" modified="2025-10-28T06:19:52.315012Z" visited="2025-10-28T06:19:52.315009Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-10-28T06:19:52.315010Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/timing_report.txt" added="2025-10-29T01:07:31.972465Z" modified="2025-10-29T01:33:30.355248Z" visited="2025-10-29T01:07:31.972466Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-10-29T01:33:30.355247Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/run.sh" added="2025-10-29T01:08:22.207440Z" modified="2025-10-29T01:33:34.272027Z" visited="2025-10-29T01:08:22.207441Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-shellscript"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-10-29T01:33:34.272004Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/clean.sed" added="2025-10-29T01:10:23.541611Z" modified="2025-10-29T01:33:38.215065Z" visited="2025-10-29T01:10:23.541611Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-10-29T01:33:38.215063Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/parse.awk" added="2025-10-29T01:11:19.969857Z" modified="2025-10-29T01:32:30.941215Z" visited="2025-10-29T01:11:19.969858Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-awk"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-10-29T01:32:30.941213Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/generate.pl" added="2025-10-29T01:12:18.341832Z" modified="2025-10-29T01:29:18.090926Z" visited="2025-10-29T01:12:18.341833Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-10-29T01:29:18.090924Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/file2.pl" added="2025-11-01T15:24:42.466856Z" modified="2025-11-03T16:47:41.380105Z" visited="2025-11-01T15:24:42.466857Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T16:47:41.380101Z" count="6"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/file1.pl" added="2025-11-01T15:25:22.072383Z" modified="2025-11-03T16:44:37.442369Z" visited="2025-11-01T15:25:22.072384Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T16:44:37.442364Z" count="8"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/file3.pl" added="2025-11-01T15:34:50.147130Z" modified="2025-11-03T16:52:27.227105Z" visited="2025-11-01T15:34:50.147131Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T16:52:27.227101Z" count="11"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/file4.pl" added="2025-11-01T15:40:35.859043Z" modified="2025-11-03T16:57:37.814194Z" visited="2025-11-01T15:40:35.859043Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T16:57:37.814190Z" count="10"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/file5.pl" added="2025-11-02T11:45:13.510349Z" modified="2025-11-03T16:59:55.502421Z" visited="2025-11-02T11:45:13.510349Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T16:59:55.502418Z" count="13"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/file6.pl" added="2025-11-02T11:52:54.868856Z" modified="2025-11-03T17:05:03.988990Z" visited="2025-11-02T11:52:54.868856Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T17:05:03.988987Z" count="8"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/file7.pl" added="2025-11-02T11:58:27.432367Z" modified="2025-11-03T02:23:34.869587Z" visited="2025-11-02T11:58:27.432368Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T02:23:34.869585Z" count="8"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/file8.pl" added="2025-11-02T12:00:39.816218Z" modified="2025-11-03T02:30:39.957880Z" visited="2025-11-02T12:00:39.816219Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T02:30:39.957877Z" count="6"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/file9.pl" added="2025-11-02T12:07:55.734508Z" modified="2025-11-03T02:36:09.609895Z" visited="2025-11-02T12:07:55.734509Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T02:36:09.609893Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/file10.pl" added="2025-11-02T12:11:54.712305Z" modified="2025-11-03T02:47:29.766336Z" visited="2025-11-02T12:11:54.712307Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T02:47:29.766334Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/file11.pl" added="2025-11-02T12:20:43.849416Z" modified="2025-11-03T02:53:50.730245Z" visited="2025-11-02T12:20:43.849417Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T02:53:50.730243Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/file12.pl" added="2025-11-02T13:28:07.544644Z" modified="2025-11-03T03:05:04.232934Z" visited="2025-11-02T13:28:07.544645Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T03:05:04.232930Z" count="7"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/file13.pl" added="2025-11-02T13:38:20.243270Z" modified="2025-11-03T03:13:52.694854Z" visited="2025-11-02T13:38:20.243271Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T03:13:52.694851Z" count="7"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/file14.pl" added="2025-11-02T13:44:17.945058Z" modified="2025-11-03T03:25:34.299796Z" visited="2025-11-02T13:44:17.945059Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T03:25:34.299795Z" count="10"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/file15.pl" added="2025-11-02T13:49:28.375813Z" modified="2025-11-03T14:27:01.438451Z" visited="2025-11-02T13:49:28.375814Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T14:27:01.438449Z" count="9"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/file16.pl" added="2025-11-02T13:52:09.421031Z" modified="2025-11-03T14:41:17.937369Z" visited="2025-11-02T13:52:09.421032Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T14:41:17.937367Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/file17.pl" added="2025-11-02T13:55:40.516791Z" modified="2025-11-03T14:44:47.748408Z" visited="2025-11-02T13:55:40.516792Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T14:44:47.748406Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/file18.pl" added="2025-11-02T14:00:12.319549Z" modified="2025-11-03T14:47:47.627035Z" visited="2025-11-02T14:00:12.319550Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T14:47:47.627033Z" count="5"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/file19.pl" added="2025-11-02T14:04:32.652164Z" modified="2025-11-03T14:51:12.014077Z" visited="2025-11-02T14:04:32.652165Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T14:51:12.014075Z" count="5"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/file20.pl" added="2025-11-02T14:08:25.028170Z" modified="2025-11-03T14:58:09.617328Z" visited="2025-11-02T14:08:25.028171Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T14:58:09.617327Z" count="9"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/file21.pl" added="2025-11-02T14:12:37.137743Z" modified="2025-11-03T15:11:15.213442Z" visited="2025-11-02T14:12:37.137744Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T15:11:15.213440Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/file22.pl" added="2025-11-02T14:17:17.815407Z" modified="2025-11-03T15:13:49.285632Z" visited="2025-11-02T14:17:17.815408Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T15:13:49.285630Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/file23.pl" added="2025-11-02T14:21:10.445437Z" modified="2025-11-03T15:17:18.816345Z" visited="2025-11-02T14:21:10.445438Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T15:17:18.816343Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/file24.pl" added="2025-11-02T14:23:51.084862Z" modified="2025-11-03T15:20:16.225006Z" visited="2025-11-02T14:23:51.084863Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T15:20:16.225004Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/file25.pl" added="2025-11-02T14:26:57.221354Z" modified="2025-11-03T15:23:08.137410Z" visited="2025-11-02T14:26:57.221355Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T15:23:08.137408Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/file26.pl" added="2025-11-02T14:30:33.104780Z" modified="2025-11-03T15:26:47.648733Z" visited="2025-11-02T14:30:33.104781Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T15:26:47.648731Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/file27.pl" added="2025-11-02T14:39:44.743829Z" modified="2025-11-03T15:33:23.511696Z" visited="2025-11-02T14:39:44.743830Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T15:33:23.511693Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/file28.pl" added="2025-11-02T14:42:00.844420Z" modified="2025-11-03T15:47:12.860402Z" visited="2025-11-02T14:42:00.844421Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T15:47:12.860400Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/file29.pl" added="2025-11-02T14:47:18.638217Z" modified="2025-11-03T15:50:50.319654Z" visited="2025-11-02T14:47:18.638218Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T15:50:50.319652Z" count="8"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/file30.pl" added="2025-11-02T15:01:07.228150Z" modified="2025-11-03T15:54:36.913312Z" visited="2025-11-02T15:01:07.228151Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T15:54:36.913311Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/file31.pl" added="2025-11-02T15:06:09.289800Z" modified="2025-11-03T16:03:07.279814Z" visited="2025-11-02T15:06:09.289800Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T16:03:07.279813Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/file32.pl" added="2025-11-02T15:08:32.947944Z" modified="2025-11-03T16:06:50.153168Z" visited="2025-11-02T15:08:32.947945Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T16:06:50.153167Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/file33.pl" added="2025-11-02T15:14:14.349066Z" modified="2025-11-03T16:08:23.767670Z" visited="2025-11-02T15:14:14.349067Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T16:08:23.767668Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/file34.pl" added="2025-11-02T15:17:35.701763Z" modified="2025-11-03T16:10:20.015627Z" visited="2025-11-02T15:17:35.701764Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T16:10:20.015615Z" count="5"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/file35.pl" added="2025-11-02T15:22:20.842844Z" modified="2025-11-03T16:15:56.196103Z" visited="2025-11-02T15:22:20.842845Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T16:15:56.196098Z" count="6"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/file36.pl" added="2025-11-02T15:26:13.568471Z" modified="2025-11-03T16:18:05.560961Z" visited="2025-11-02T15:26:13.568472Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T16:18:05.560958Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/file37.pl" added="2025-11-02T15:32:14.142481Z" modified="2025-11-03T16:20:30.384082Z" visited="2025-11-02T15:32:14.142482Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T16:20:30.384079Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/file38.pl" added="2025-11-02T15:38:58.799775Z" modified="2025-11-03T16:23:05.876758Z" visited="2025-11-02T15:38:58.799776Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T16:23:05.876755Z" count="14"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/input.txt" added="2025-11-03T01:02:22.338690Z" modified="2025-11-03T02:23:03.975660Z" visited="2025-11-03T01:02:22.338691Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T02:23:03.975658Z" count="11"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/netlist.v" added="2025-11-03T02:27:09.820925Z" modified="2025-11-03T03:03:53.391209Z" visited="2025-11-03T02:27:09.820926Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-verilog"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T03:03:53.391207Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/netlist.sp" added="2025-11-03T02:42:40.692117Z" modified="2025-11-03T02:43:55.851569Z" visited="2025-11-03T02:42:40.692118Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T02:43:55.851567Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/design.v" added="2025-11-03T02:54:49.727477Z" modified="2025-11-03T02:56:21.524861Z" visited="2025-11-03T02:54:49.727477Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-verilog"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T02:56:21.524859Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/marks.txt" added="2025-11-03T14:32:16.468640Z" modified="2025-11-03T14:33:03.724615Z" visited="2025-11-03T14:32:16.468641Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T14:33:03.724614Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/demo.txt" added="2025-11-03T16:25:05.241936Z" modified="2025-11-03T16:25:05.241943Z" visited="2025-11-03T16:25:05.241937Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T16:25:05.241939Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/file39.pl" added="2025-11-03T16:28:16.422370Z" modified="2025-11-03T16:28:20.689851Z" visited="2025-11-03T16:28:16.422372Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T16:28:20.689847Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/file40.pl" added="2025-11-03T16:34:50.757838Z" modified="2025-11-03T16:36:14.326663Z" visited="2025-11-03T16:34:50.757839Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-perl"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T16:36:14.326661Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/demo1.txt" added="2025-11-03T16:54:35.635442Z" modified="2025-11-03T16:54:35.635450Z" visited="2025-11-03T16:54:35.635444Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-03T16:54:35.635447Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/design.sv" added="2025-11-08T16:27:06.086542Z" modified="2025-11-08T16:27:06.086547Z" visited="2025-11-08T16:27:06.086543Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-svsrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-08T16:27:06.086545Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/datapath.sv" added="2025-11-08T16:27:31.477961Z" modified="2025-11-08T16:27:31.477964Z" visited="2025-11-08T16:27:31.477961Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-svsrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-08T16:27:31.477963Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/controlpath.sv" added="2025-11-08T16:28:04.886075Z" modified="2025-11-08T16:30:44.783137Z" visited="2025-11-08T16:28:04.886076Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-svsrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-08T16:30:44.783135Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/transaction.sv" added="2025-11-08T16:37:02.537348Z" modified="2025-11-08T16:37:02.537352Z" visited="2025-11-08T16:37:02.537348Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-svsrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-08T16:37:02.537350Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/interface.sv" added="2025-11-08T16:39:50.270536Z" modified="2025-11-08T16:39:50.270540Z" visited="2025-11-08T16:39:50.270537Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-svsrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-08T16:39:50.270538Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/generator.sv" added="2025-11-08T16:42:42.268846Z" modified="2025-11-08T16:42:42.268850Z" visited="2025-11-08T16:42:42.268847Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-svsrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-08T16:42:42.268848Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/driver.sv" added="2025-11-08T16:44:17.004401Z" modified="2025-11-08T16:44:17.004404Z" visited="2025-11-08T16:44:17.004401Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-svsrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-08T16:44:17.004402Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/monitor.sv" added="2025-11-08T16:46:06.275375Z" modified="2025-11-08T16:46:06.275379Z" visited="2025-11-08T16:46:06.275376Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-svsrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-08T16:46:06.275377Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/scoreboard.sv" added="2025-11-08T16:50:26.107835Z" modified="2025-11-08T16:50:26.107839Z" visited="2025-11-08T16:50:26.107836Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-svsrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-08T16:50:26.107837Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/extended_transaction.sv" added="2025-11-08T16:52:18.724813Z" modified="2025-11-08T16:52:18.724818Z" visited="2025-11-08T16:52:18.724814Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-svsrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-08T16:52:18.724816Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/environment.sv" added="2025-11-08T16:53:32.440163Z" modified="2025-11-08T16:53:50.590238Z" visited="2025-11-08T16:53:32.440164Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-svsrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-08T16:53:50.590235Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/test.sv" added="2025-11-08T16:56:06.376375Z" modified="2025-11-08T16:56:06.376379Z" visited="2025-11-08T16:56:06.376376Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-svsrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-08T16:56:06.376377Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/top.sv" added="2025-11-08T16:57:26.393292Z" modified="2025-11-08T17:00:27.102312Z" visited="2025-11-08T16:57:26.393293Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-svsrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-08T17:00:27.102310Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/advitha/half_adder.v" added="2025-11-17T13:40:46.747150Z" modified="2025-11-17T13:40:46.747154Z" visited="2025-11-17T13:40:46.747151Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-verilog"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-17T13:40:46.747152Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+</xbel>

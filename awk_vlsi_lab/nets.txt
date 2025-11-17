@@ -1,0 +1,4 @@
+net_clk [0:0]
+net_data [7:0]
+net_ctrl [3:0]
+net_flag [0:0]

@@ -1,0 +1,10 @@
+Design: top
+Wireload Model: typ_28nm
+Cell Count:  1345
+Combinational Cells:  890
+Noncombinational Cells:  455
+Registers:  220
+Buffers:   120
+Inverters: 80
+Macro Cells:  0
+Total Area:  1234.56

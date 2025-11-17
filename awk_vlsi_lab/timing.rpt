@@ -1,0 +1,14 @@
+Startpoint: U4/Q
+Endpoint:   U5/D
+Path Group: clk
+Slack (VIOLATED): -0.120
+---------------------------------
+Startpoint: U1/Y
+Endpoint:   U4/D
+Path Group: clk
+Slack: 0.035
+---------------------------------
+Startpoint: U2/Y
+Endpoint:   U3/A
+Path Group: clk
+Slack (VIOLATED): -0.052

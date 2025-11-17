@@ -1,0 +1,9 @@
+read -p "Enter file name: " fname
+read -p "Enter the Pattern: " pattern
+grep -iq $pattern $fname 
+
+if [ $? -eq 0 ] ; then 
+	echo "Pattern Found"
+else	
+	echo "Pattern not found"
+fi

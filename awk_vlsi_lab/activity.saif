@@ -1,0 +1,16 @@
+(SAIFILE
+  (SAIFVERSION "2.0")
+  (DURATION 1000)
+  (INSTANCE top
+    (NET clk (TOGGLE 200))
+    (NET data[0] (TOGGLE 45))
+    (NET data[1] (TOGGLE 58))
+    (NET data[2] (TOGGLE 61))
+    (NET data[3] (TOGGLE 54))
+    (NET data[4] (TOGGLE 42))
+    (NET data[5] (TOGGLE 39))
+    (NET data[6] (TOGGLE 51))
+    (NET data[7] (TOGGLE 60))
+    (NET rst (TOGGLE 10))
+  )
+)

@@ -1,0 +1,4 @@
+cell (INV_X1) { area : 1.20; pin(Y) { function : "!A"; } }
+cell (NAND2_X1) { area : 2.10; pin(Y) { function : "!(A * B)"; } }
+cell (NOR2_X2) { area : 3.30; pin(Y) { function : "!(A + B)"; } }
+cell (DFF_X1) { area : 5.50; pin(Q) { function : "D"; } }

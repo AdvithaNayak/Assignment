@@ -1,0 +1,12 @@
+Point                                        Incr       Path
+----------------------------------------- --------- ---------
+clock clk (rise edge)                        0.000      0.000
+U1/Y (r)                                     0.085      0.085
+U2/Y (f)                                     0.052      0.137
+U3/Y (r)                                     0.090      0.227
+data arrival time                                        0.227
+
+clock clk (rise edge)                        0.000      0.000
+U4/CK (r)                                    0.100      0.100
+data required time                                        0.180
+slack (VIOLATED)                                         -0.047

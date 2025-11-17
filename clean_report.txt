@@ -1,0 +1,4 @@
+Net A coupled with Net B   0.120
+Net C coupled with Net D   0.080
+Net E coupled with Net F   0.150
+Net X coupled with Net Y   0.200

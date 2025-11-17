@@ -1,0 +1,7 @@
+# Instance power report (mW)
+Cell: U1  Type=NAND2_X1  Power=0.45mW
+Cell: U2  Type=INV_X1    Power=0.12mW
+Cell: U3  Type=NOR2_X2   Power=0.31mW
+Cell: U4  Type=DFF_X1    Power=0.80mW
+Cell: U5  Type=DFF_X1    Power=0.77mW
+Total Power: 2.45mW

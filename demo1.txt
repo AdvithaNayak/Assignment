@@ -1,0 +1,4 @@
+error
+Error is present
+ok
+fatal error

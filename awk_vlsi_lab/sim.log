@@ -1,0 +1,8 @@
+# Simplified simulator log
+Time 10ns: U1 output n1=1
+Time 12ns: U2 output n2=0
+Time 15ns: U3 output out=1
+Time 20ns: U4 Q=q1=0 (posedge clk)
+Time 30ns: U5 Q=q2=1 (posedge clk)
+ERROR: X propagation detected at net out at 35ns
+WARNING: Unknown strength at U2/Y at 36ns

@@ -1,0 +1,4 @@
+Net A coupled with Net B Crosstalk = 0.120ns
+Net C coupled with Net D Crosstalk = 0.080ns
+Net E coupled with Net F Crosstalk = 0.150ns
+Net X coupled with Net Y Crosstalk = 0.200ns
