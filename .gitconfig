@@ -3,3 +3,9 @@
 	email = advitha@gmail.com
 [init]
 	defaultBranch = main
+[alias]
+	log = log --oneline --graph --decorate --all
+	lg = log --oneline --graph --decorate --all
+	st = status
+[core]
+	editor = gedit --wait

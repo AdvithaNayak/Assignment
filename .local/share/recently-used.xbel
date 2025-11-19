@@ -803,4 +803,14 @@
       </metadata>
     </info>
   </bookmark>
+  <bookmark href="file:///home/advitha/GetHelp.txt" added="2025-11-19T16:02:03.067306Z" modified="2025-11-19T16:03:02.064268Z" visited="2025-11-19T16:02:03.067307Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-zerosize"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-11-19T16:03:02.064266Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
 </xbel>

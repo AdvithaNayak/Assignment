@@ -966,3 +966,93 @@ clear
 gedit file6.pl &
 chmod +x file6.pl
 perl file6.pl 
+git remote
+git remote add origin https:///github.com/AdvithaNayak/Assignment
+git remote set-url origin git@github.com:AdvithaNayak/Assignment
+git remote -v
+git push -u origin main
+git push -u origin master
+ssh-keygen -t ed25519 -C "AdvithaNayak@github"
+cat ~/.ssh/id_ed25519.pub
+cat ~/password.pub
+ssh -T git@github.com
+mkdir -p ~/.ssh
+mv ~/password ~/.ssh/id_ed25519
+mv ~/password.pub ~/.ssh/id_ed25519.pub
+chmod 600 ~/.ssh/id_ed25519
+chmod 644 ~/.ssh/id_ed25519.pub
+cat ~/.ssh/id_ed25519.pub
+ssh -T git@github.com
+chmod 700 ~/.ssh
+eval "$(ssh-agent -s)"
+ssh-add ~/.ssh/id_ed25519
+cat ~/.ssh/id_ed25519.pub
+ssh -T git@github.com
+cat ~/.ssh/id_ed25519.pub
+ssh -T git@github.com
+clear
+git push -u origin main
+git push -u origin master
+git remote set-url origin git@github.com:AdvithaNayak/<Assignment>.git
+git remote set-url origin git@github.com:AdvithaNayak/<Advitha_svlsi>.git
+git remote set-url origin git@github.com:AdvithaNayak/<Assignment>.git
+git remote set-url origin git@github.com:AdvithaNayak/Assignment.git
+git push -u origin main
+git fetch origin main
+clear
+git switch -c feature
+git branch
+touch emp.c
+git add emp.c
+git commit -m "Added main emp in feature branch"
+git checkout
+git branch
+git checkout main
+git merge feature
+git branch -d feature
+clear
+git stash
+git stash apply
+git stash pop
+git stash
+clear
+git config --global alias.log "log --oneline --graph --decorate --all"
+git config --global alias.lg "log --oneline --graph --decorate --all"
+clear
+git config --global alias.lg "log --oneline --graph --decorate --all"
+git lg
+git config --global alias.st status
+git st
+touch a.log b.log ab.rpt
+git clean -n
+git clean -f
+git clean -fx
+clear
+git --version
+git help -a
+git help checkout
+git help switch
+git help -i
+git help tutorial
+git config user.name "Advitha"
+
+git config user.name "Advitha"
+git config --global user.email "advitha@gmail.com"
+git config --global core.editor  "gedit --wait"
+git config --list
+clear
+mkdir VersionControl
+cd VersionControl/
+git init
+cat > README.txt
+cat > GetHelp.txt
+ls
+git status
+ls
+git add README.txt
+ls
+git status
+git add *.txt
+git status
+git commit -m "Initial Project Setup: Cretaed Basic files."
+git status
